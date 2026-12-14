@@ -1,0 +1,6 @@
+# Core runtime has NO required third-party packages: Ollama mode uses only the standard library.
+# Install what you need:
+rich>=13.7            # optional: nicer terminal UI (falls back to plain text)
+openai>=1.40          # only for LLM_PROVIDER=openai
+google-genai>=1.0     # only for LLM_PROVIDER=gemini
+pytest>=8.0           # tests
